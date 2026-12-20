@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ডোমেইন খোঁজ | ফ্রিতে দেখুন ডোমেইন ফাঁকা আছে কি না</title>
+<meta name="description" content="আপনার পছন্দের নাম লিখে .com, .net, .xyz, .online-সহ ১৩টি ডোমেইনে দেখুন কোনটা ফাঁকা আছে। ফাঁকা পেলে সরাসরি রেজিস্ট্রারে কেনার লিংক।">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ডোমেইন খোঁজ: নাম লিখুন, ফাঁকা ডোমেইন দেখুন">
+<meta property="og:description" content="পছন্দের নামটি লিখে একসাথে অনেক ডোমেইনে ফাঁকা আছে কি না যাচাই করুন।">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ccircle cx='15' cy='15' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3Cpath d='M20 20l6 6' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"{{SITE_NAME}}","url":"{{SITE_URL}}/","inLanguage":"bn",
+ "potentialAction":{"@type":"SearchAction","target":"{{SITE_URL}}/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ডোমেইন ফাঁকা আছে কি না কীভাবে বুঝব?","acceptedAnswer":{"@type":"Answer","text":"পছন্দের নাম লিখে খুঁজুন। যে ডোমেইনের পাশে ফাঁকা লেখা আসবে সেটি নিবন্ধিত নয়। কেনার আগে রেজিস্ট্রারের পেজে আরেকবার দাম ও প্রাপ্যতা দেখে নিন।"}},
+ {"@type":"Question","name":"ডোমেইন কিনতে কত খরচ?","acceptedAnswer":{"@type":"Answer","text":"দাম ডোমেইনের শেষাংশ ও রেজিস্ট্রারভেদে আলাদা হয়, তাই কেনার পেজে সর্বশেষ দাম দেখুন। .com সাধারণত বছরে কয়েক ডলার থেকে শুরু।"}},
+ {"@type":"Question","name":"ডোমেইন কেনার পর কী করব?","acceptedAnswer":{"@type":"Answer","text":"হোস্টিং বা সার্ভারের আইপি ঠিকানায় ডোমেইনের DNS সেটিংস (A রেকর্ড) যুক্ত করুন, তারপর Google Search Console-এ সাইট যোগ করুন।"}}
+]}
+</script>
+<style>
+:root{
+  --bg:#f6f8f7; --panel:#ffffff; --fg:#10201d; --mute:#5b6b67; --line:#dbe4e1;
+  --accent:#0f766e; --accent-ink:#ffffff; --good:#0f766e; --good-bg:#d9f2ee; --bad:#9a3b3b; --bad-bg:#f6e3e3; --warn:#8a6a12; --warn-bg:#f8efcf;
+  --font-body:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif; --font-head:'Space Grotesk','Hind Siliguri',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b1513; --panel:#12211e; --fg:#e7f1ee; --mute:#93a8a3; --line:#24403a;
+  --accent:#2dd4bf; --accent-ink:#04201c; --good:#5eead4; --good-bg:#12332e; --bad:#f19a9a; --bad-bg:#3a1f1f; --warn:#f1d27a; --warn-bg:#3a3014; color-scheme:dark}}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--font-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
+[hidden]{display:none!important}
+.wrap{max-width:760px;margin:0 auto}
+.top{display:flex;align-items:center;gap:10px;padding:18px 0;font:700 20px var(--font-head)}
+.top i{width:28px;height:28px;border-radius:7px;background:var(--accent);display:inline-block}
+h1{font:700 clamp(28px,6vw,44px)/1.15 var(--font-head);margin:20px 0 10px;text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 22px;max-width:56ch}
+form{display:flex;gap:8px;flex-wrap:wrap}
+input[type=text]{flex:1;min-width:0;font:inherit;font-size:18px;padding:14px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--fg)}
+button{font:inherit;cursor:pointer}
+.go{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:14px 24px;font-weight:600}
+.go:disabled{opacity:.6}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+#out{margin-top:24px;display:grid;gap:8px}
+.msg{padding:12px 14px;border-radius:8px;background:var(--warn-bg);color:var(--warn)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.row.available{border-color:var(--good)}
+.dn{font:600 18px var(--font-head);overflow-wrap:anywhere}
+.dn small{display:block;font:400 13px var(--font-body);color:var(--mute)}
+.badge{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;justify-self:end}
+.badge.available{background:var(--good-bg);color:var(--good)}
+.badge.taken{background:var(--bad-bg);color:var(--bad)}
+.badge.unknown{background:var(--warn-bg);color:var(--warn)}
+.buy{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.buy a{font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:500}
+.buy a:first-child{background:var(--accent);color:var(--accent-ink)}
+section.info{margin-top:44px;border-top:1px solid var(--line);padding-top:8px}
+h2{font:700 22px var(--font-head);margin:28px 0 8px}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0 0;color:var(--mute)}
+.steps{padding-left:20px;color:var(--mute)}
+footer{margin-top:40px;font-size:13px;color:var(--mute)}
+@media (max-width:480px){.row{grid-template-columns:1fr}.badge{justify-self:start}}
+@media (prefers-reduced-motion:no-preference){.go{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><i aria-hidden="true"></i><span>{{SITE_NAME}}</span></div>
+  <main>
+    <h1>পছন্দের ডোমেইন ফাঁকা আছে কি না দেখুন</h1>
+    <p class="lead">নামটি লিখুন। একসাথে .com, .net, .xyz, .online-সহ অনেক শেষাংশে যাচাই করে দেখাব কোনটা ফাঁকা।</p>
+    <form id="f" autocomplete="off">
+      <input type="text" id="q" name="q" placeholder="যেমন: mybrand বা mybrand.com" aria-label="ডোমেইনের নাম" maxlength="80" autocapitalize="none" spellcheck="false" required>
+      <button class="go" id="btn" type="submit">খুঁজুন</button>
+    </form>
+    <p class="hint">শুধু ইংরেজি অক্ষর, সংখ্যা ও হাইফেন (-) চলবে।</p>
+    <div id="out" aria-live="polite"></div>
+
+    <section class="info" aria-labelledby="how">
+      <h2 id="how">ডোমেইন কেনার ধাপ</h2>
+      <ol class="steps">
+        <li>উপরে নাম লিখে ফাঁকা ডোমেইন খুঁজুন।</li>
+        <li>পছন্দের ডোমেইনের পাশের "কিনুন" বাটনে চাপুন। রেজিস্ট্রারের পেজ খুলবে।</li>
+        <li>সেখানে সর্বশেষ দাম দেখে অ্যাকাউন্ট খুলে পেমেন্ট করুন।</li>
+        <li>কেনার পর হোস্টিংয়ের সাথে জুড়ে সাইট চালু করুন।</li>
+      </ol>
+      <h2>সাধারণ প্রশ্ন</h2>
+      <details><summary>ডোমেইন ফাঁকা আছে কি না কীভাবে বুঝব?</summary><p>যার পাশে "ফাঁকা" লেখা আসবে সেটি নিবন্ধিত নয়। কেনার আগে রেজিস্ট্রারের পেজে আরেকবার দাম ও প্রাপ্যতা দেখে নিন, কারণ কিছু ডোমেইন সংরক্ষিত বা প্রিমিয়াম দামের হতে পারে।</p></details>
+      <details><summary>ডোমেইন কিনতে কত খরচ?</summary><p>দাম শেষাংশ ও রেজিস্ট্রারভেদে আলাদা। তাই কেনার পেজে সর্বশেষ দাম দেখুন।</p></details>
+      <details><summary>কেনার পর কী করব?</summary><p>হোস্টিং বা সার্ভারের আইপিতে ডোমেইনের DNS সেটিংস (A রেকর্ড) যুক্ত করুন, তারপর Google Search Console-এ সাইট যোগ করুন।</p></details>
+    </section>
+    <footer>"কিনুন" লিংকগুলো রেজিস্ট্রারের সাইটে যায়। আমরা এখান থেকে কমিশন পেতে পারি, এতে আপনার দাম বাড়ে না।</footer>
+  </main>
+</div>
+<script>
+(function(){
+var f=document.getElementById('f'),q=document.getElementById('q'),out=document.getElementById('out'),btn=document.getElementById('btn');
+var LBL={available:'ফাঁকা',taken:'ব্যবহৃত',unknown:'যাচাই হয়নি'};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function msg(t){out.replaceChildren(el('div','msg',t))}
+function render(d){
+  out.replaceChildren();
+  d.results.forEach(function(r){
+    var row=el('div','row '+r.status),dn=el('div','dn',r.domain);
+    if(r.status==='unknown')dn.appendChild(el('small','','এই শেষাংশে যাচাই করা যায়নি, রেজিস্ট্রারে দেখুন'));
+    row.appendChild(dn);row.appendChild(el('span','badge '+r.status,LBL[r.status]));
+    if(r.buy&&r.buy.length){
+      var b=el('div','buy');
+      r.buy.forEach(function(x){var a=el('a','',x.name+'-এ কিনুন');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer sponsored';b.appendChild(a)});
+      row.appendChild(b);
+    }
+    out.appendChild(row);
+  });
+}
+function search(v){
+  btn.disabled=true;msg('খোঁজা হচ্ছে...');
+  fetch('/api/check?name='+encodeURIComponent(v)).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})}).then(function(x){
+    if(!x.ok){msg(x.j.error||'কিছু একটা ভুল হয়েছে।');return}
+    render(x.j);
+  }).catch(function(){msg('সংযোগে সমস্যা হয়েছে। আবার চেষ্টা করুন।')}).then(function(){btn.disabled=false});
+}
+f.addEventListener('submit',function(e){e.preventDefault();var v=q.value.trim();if(v)search(v)});
+try{var p=new URLSearchParams(location.search).get('q');if(p){q.value=p.slice(0,80);search(q.value)}}catch(e){}
+})();
+</script>
+</body>
+</html>
